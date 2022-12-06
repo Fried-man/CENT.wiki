@@ -18,6 +18,9 @@
 - [EmailJS Documentation](https://www.emailjs.com/docs/)
 - [http](https://pub.dev/packages/http)
 - [Youtube Tutorial](https://www.youtube.com/watch?v=9HW3MZ_tsdo)
+# Confidence Model
+- [DNA Sequencing Tutorial](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning)
+- [MLflow Models](https://www.mlflow.org/docs/latest/models.html#model-api)
 # Team
 - [Google Drive Folder](https://drive.google.com/drive/folders/1R271Pa1oPM173dXicbksAPssjb-X3Pb-?usp=sharing)
 - [Team Canvas Page](https://gatech.instructure.com/groups/202186/wiki)
